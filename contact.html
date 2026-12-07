@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Store Locations | Paras Gourmet Store, Ahmedabad</title>
+    <meta name="description" content="Visit Paras Gourmet Store in Navrangpura or Shela, Ahmedabad. Store timings, directions, phone numbers and enquiry form.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- small info bar at the very top -->
+    <div class="top-bar">
+        <div class="container">
+            <span>🚚 Free home delivery · Call / WhatsApp <a href="tel:+919824726666">98247 26666</a></span>
+            <span class="hide-mobile">Open all 7 days · 8:30 AM – 10:00 PM</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Paras Gourmet Store logo">
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Our Range</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contact.html" class="nav-cta active">Visit Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="page-banner">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+                <h1>Visit Us</h1>
+                <p>Two stores in Ahmedabad, open every day. Drop in, call, or send us a message.</p>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+
+                <!-- ===== STORE CARDS ===== -->
+                <div class="store-grid reveal">
+                    <div class="store-card">
+                        <span class="badge">Newer branch</span>
+                        <h3>Shela</h3>
+                        <ul>
+                            <li><b>Address:</b> A-4, Ground Floor, Block A, Sky City Arcade, Club O7 Road, Shela, Ahmedabad, Gujarat 380057</li>
+                            <li><b>Phone / WhatsApp:</b> <a href="tel:+919824726666">98247 26666</a></li>
+                            <li><b>Timings:</b> 8:30 AM – 10:00 PM, all days</li>
+                            <li><b>Free home delivery</b> in nearby areas</li>
+                        </ul>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Paras+Gourmet+Store+Sky+City+Arcade+Shela+Ahmedabad" class="btn" target="_blank">Get Directions</a>
+                        <a href="https://wa.me/919824726666" class="btn btn-whatsapp" target="_blank">WhatsApp</a>
+                    </div>
+
+                    <div class="store-card">
+                        <span class="badge">Since 1979</span>
+                        <h3>Navrangpura</h3>
+                        <ul>
+                            <li><b>Address:</b> Ambalal Chambers, Shri B.L. Dandwala Marg, St. Xavier's School Road, Navrangpura, Ahmedabad, Gujarat 380009</li>
+                            <li><b>Phone:</b> <a href="tel:+919724126666">97241 26666</a></li>
+                            <li><b>Timings:</b> Closes at 10:00 PM, all days</li>
+                            <li><b>Home delivery</b> available</li>
+                        </ul>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Paras+The+Gourmet+Store+Navrangpura+Ahmedabad" class="btn" target="_blank">Get Directions</a>
+                        <a href="https://wa.me/919724126666" class="btn btn-whatsapp" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- ===== MAP ===== -->
+                <div class="reveal">
+                    <div class="map-tabs">
+                        <button class="btn map-btn" data-map="https://maps.google.com/maps?q=Paras%20Gourmet%20Store%2C%20Sky%20City%20Arcade%2C%20Shela%2C%20Ahmedabad&z=16&output=embed">Shela Map</button>
+                        <button class="btn btn-outline map-btn" data-map="https://maps.google.com/maps?q=Paras%20The%20Gourmet%20Store%2C%20Navrangpura%2C%20Ahmedabad&z=16&output=embed">Navrangpura Map</button>
+                    </div>
+                    <div class="map-wrap">
+                        <iframe id="storeMap" src="https://maps.google.com/maps?q=Paras%20Gourmet%20Store%2C%20Sky%20City%20Arcade%2C%20Shela%2C%20Ahmedabad&z=16&output=embed" title="Map showing Paras Gourmet Store" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FORM + HOURS ===== -->
+        <section class="why">
+            <div class="container contact-layout">
+
+                <form class="enquiry-form" id="enquiryForm" novalidate>
+                    <h2>Send an Enquiry</h2>
+                    <p>Looking for a product, a gift hamper or home delivery? Fill this in and we'll open WhatsApp with your message ready to send.</p>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" placeholder="e.g. Riya Shah">
+                            <p class="error-msg">Please enter your name.</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Mobile Number *</label>
+                            <input type="tel" id="phone" placeholder="10-digit number" maxlength="10">
+                            <p class="error-msg">Enter a valid 10-digit mobile number.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email (optional)</label>
+                            <input type="email" id="email" placeholder="you@example.com">
+                            <p class="error-msg">This email doesn't look right.</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="store">Preferred Store *</label>
+                            <select id="store">
+                                <option value="">-- Select --</option>
+                                <option value="Shela">Shela</option>
+                                <option value="Navrangpura">Navrangpura</option>
+                            </select>
+                            <p class="error-msg">Please choose a store.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>What is it about?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="type" value="Product availability" checked> Product availability</label>
+                            <label><input type="radio" name="type" value="Gift hamper"> Gift hamper</label>
+                            <label><input type="radio" name="type" value="Home delivery"> Home delivery</label>
+                            <label><input type="radio" name="type" value="Other"> Other</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" rows="4" placeholder="e.g. Do you have Lotus Biscoff spread in stock?"></textarea>
+                        <p class="error-msg">Please write at least a few words.</p>
+                    </div>
+
+                    <button type="submit" class="btn">Submit Enquiry</button>
+
+                    <div class="form-success">
+                        <h3>Thank you, <span id="successName"></span>! 🎉</h3>
+                        <p>Your enquiry is ready. Tap below to send it to us on WhatsApp and we'll reply soon.</p>
+                        <a href="#" id="waSend" class="btn btn-whatsapp" target="_blank">Send on WhatsApp</a>
+                    </div>
+                </form>
+
+                <div>
+                    <h2>Store Timings</h2>
+                    <table class="hours-table">
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Shela</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Monday</td><td>8:30 AM – 10:00 PM</td></tr>
+                            <tr><td>Tuesday</td><td>8:30 AM – 10:00 PM</td></tr>
+                            <tr><td>Wednesday</td><td>8:30 AM – 10:00 PM</td></tr>
+                            <tr><td>Thursday</td><td>8:30 AM – 10:00 PM</td></tr>
+                            <tr><td>Friday</td><td>8:30 AM – 10:00 PM</td></tr>
+                            <tr><td>Saturday</td><td>8:30 AM – 10:00 PM</td></tr>
+                            <tr><td>Sunday</td><td>8:30 AM – 10:00 PM</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h2 style="margin-top: 40px;">FAQs</h2>
+                    <div class="faq">
+                        <details>
+                            <summary>Do you deliver to my home?</summary>
+                            <p>Yes, we offer free home delivery in nearby areas. Just call or WhatsApp your order list to the store closest to you.</p>
+                        </details>
+                        <details>
+                            <summary>Can I check if a product is in stock?</summary>
+                            <p>Of course. Send us the product name or a photo on WhatsApp and we'll confirm availability and price.</p>
+                        </details>
+                        <details>
+                            <summary>Do you make custom gift hampers?</summary>
+                            <p>Yes! Tell us the occasion, budget and number of hampers, and we'll suggest options for you.</p>
+                        </details>
+                        <details>
+                            <summary>Is there any discount on bulk purchases?</summary>
+                            <p>We run a special discount on purchases above ₹1,500. Ask at the counter for current offers.</p>
+                        </details>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo"><img src="images/logo.png" alt="Paras Gourmet Store logo"></a>
+                <p>Ahmedabad's own gourmet store since 1979. Imported chocolates, beverages, snacks, organic food and everyday groceries under one roof.</p>
+                <div class="socials">
+                    <a href="https://www.instagram.com/paras.gourmetstore/" target="_blank">Instagram</a>
+                    <a href="https://wa.me/919824726666" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Our Range</a></li>
+                    <li><a href="reviews.html">Customer Reviews</a></li>
+                    <li><a href="contact.html">Contact &amp; Directions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Shela Branch</h4>
+                <ul>
+                    <li>A-4, Ground Floor, Block A, Sky City Arcade, Club O7 Road, Shela, Ahmedabad 380057</li>
+                    <li><a href="tel:+919824726666">📞 98247 26666</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Navrangpura (Since 1979)</h4>
+                <ul>
+                    <li>Ambalal Chambers, Shri B.L. Dandwala Marg, St. Xavier's School Road, Navrangpura, Ahmedabad 380009</li>
+                    <li><a href="tel:+919724126666">📞 97241 26666</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Paras Gourmet Store, Ahmedabad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="toTop" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

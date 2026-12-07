@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Range | Paras Gourmet Store, Ahmedabad</title>
+    <meta name="description" content="Browse the Paras Gourmet Store range - exotic chocolates, imported beverages, snacks, frozen food, organic groceries and gift hampers.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- small info bar at the very top -->
+    <div class="top-bar">
+        <div class="container">
+            <span>🚚 Free home delivery · Call / WhatsApp <a href="tel:+919824726666">98247 26666</a></span>
+            <span class="hide-mobile">Open all 7 days · 8:30 AM – 10:00 PM</span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Paras Gourmet Store logo">
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html" class="active">Our Range</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contact.html" class="nav-cta">Visit Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="page-banner">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> / Our Range</p>
+                <h1>Our Range</h1>
+                <p>A peek at what's on our shelves. Stock keeps changing, so message us to check availability and prices.</p>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+
+                <!-- filter buttons + search -->
+                <div class="toolbar">
+                    <div class="filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="sweet">Chocolates &amp; Sweets</button>
+                        <button class="filter-btn" data-filter="drinks">Beverages</button>
+                        <button class="filter-btn" data-filter="snacks">Snacks &amp; Meals</button>
+                        <button class="filter-btn" data-filter="pantry">Pantry &amp; Healthy</button>
+                        <button class="filter-btn" data-filter="more">Gifting &amp; More</button>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search e.g. Nutella, tonic, dates...">
+                    </div>
+                </div>
+
+                <div class="product-grid">
+
+                    <div class="product-card" data-category="sweet">
+                        <img src="images/cat-chocolates.jpg" alt="Imported chocolate boxes">
+                        <div class="product-body">
+                            <span class="tag">Chocolates</span>
+                            <h3>Exotic Chocolates</h3>
+                            <p>Our most popular shelf, with imported bars, truffles and festive boxes.</p>
+                            <ul>
+                                <li>Hershey's Exotic Dark</li>
+                                <li>Toblerone &amp; Galaxy</li>
+                                <li>M&amp;M's, KitKat, Hershey's Kisses</li>
+                                <li>Cadbury Celebrations gift packs</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20your%20chocolates" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="sweet">
+                        <img src="images/aisle-2.jpg" alt="Shelf with spreads and wafer rolls">
+                        <div class="product-body">
+                            <span class="tag">Spreads &amp; Treats</span>
+                            <h3>Spreads, Cookies &amp; Wafers</h3>
+                            <p>Breakfast and dessert favourites from around the world.</p>
+                            <ul>
+                                <li>Nutella hazelnut spread</li>
+                                <li>Lotus Biscoff biscuits &amp; spread</li>
+                                <li>Wafer rolls in tins</li>
+                                <li>Imported cookies &amp; candies</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20spreads%20and%20cookies" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="drinks">
+                        <img src="images/cat-beverages.jpg" alt="Fridge with imported drinks">
+                        <div class="product-body">
+                            <span class="tag">Beverages</span>
+                            <h3>Imported &amp; Energy Drinks</h3>
+                            <p>A full chilled section of drinks you don't find in a regular kirana.</p>
+                            <ul>
+                                <li>Prime Hydration</li>
+                                <li>Monster &amp; Red Bull energy drinks</li>
+                                <li>Coca-Cola, Diet Coke &amp; Sprite</li>
+                                <li>Edelmeister 0.0 &amp; Coolberg malt drinks</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20imported%20drinks" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="drinks">
+                        <img src="images/cat-mixers.jpg" alt="Svami tonic water bottles">
+                        <div class="product-body">
+                            <span class="tag">Mixers</span>
+                            <h3>Mixers, Tonics &amp; Syrups</h3>
+                            <p>Everything for mocktails and home parties.</p>
+                            <ul>
+                                <li>Svami tonic water (incl. 3-cal tonic)</li>
+                                <li>Schweppes Ginger Ale</li>
+                                <li>Jimmy's Cocktails mixers</li>
+                                <li>Monin flavoured syrups</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20mixers%20and%20syrups" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="snacks">
+                        <img src="images/cat-snacks.jpg" alt="Snacks shelf">
+                        <div class="product-body">
+                            <span class="tag">Snacks</span>
+                            <h3>Chips &amp; Snacks</h3>
+                            <p>Crunchy imported snacks for movie nights and parties.</p>
+                            <ul>
+                                <li>Pringles (all flavours)</li>
+                                <li>Kettle chips</li>
+                                <li>Top Ramen &amp; instant noodles</li>
+                                <li>Heinz &amp; Figaro sauces and oils</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20snacks" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="snacks">
+                        <img src="images/cat-frozen.jpg" alt="Frozen food freezer">
+                        <div class="product-body">
+                            <span class="tag">Frozen</span>
+                            <h3>Frozen &amp; Ready to Cook</h3>
+                            <p>Quick meals straight from the freezer.</p>
+                            <ul>
+                                <li>Lachha, onion &amp; mix-veg parathas</li>
+                                <li>Sweet corn, green peas, mixed veg</li>
+                                <li>Samosas, aloo tikki, hara bhara kabab</li>
+                                <li>McCain fries &amp; Amul cheese</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20frozen%20food" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="pantry">
+                        <img src="images/cat-pantry.jpg" alt="Jars of dry fruits and tea boxes">
+                        <div class="product-body">
+                            <span class="tag">Pantry</span>
+                            <h3>Dry Fruits, Tea &amp; Coffee</h3>
+                            <p>Premium staples for your kitchen and for gifting.</p>
+                            <ul>
+                                <li>Dates, nuts &amp; seeds</li>
+                                <li>Davidoff &amp; other imported coffee</li>
+                                <li>Olive oils &amp; seasonings</li>
+                                <li>Pulses, dals, rice &amp; kitchen basics</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20dry%20fruits%20and%20coffee" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="pantry">
+                        <img src="images/aisle-1.jpg" alt="Organic and health food aisle">
+                        <div class="product-body">
+                            <span class="tag">Healthy</span>
+                            <h3>Organic, Vegan &amp; Fitness</h3>
+                            <p>Better-for-you choices for every diet.</p>
+                            <ul>
+                                <li>Organic groceries</li>
+                                <li>Vegan food range</li>
+                                <li>Max Protein bars &amp; snacks</li>
+                                <li>Sweeteners &amp; sugar-free options</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20organic%20and%20vegan%20products" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="pantry">
+                        <img src="images/store-night.jpg" alt="Paras store shelves at night">
+                        <div class="product-body">
+                            <span class="tag">Baking</span>
+                            <h3>Bake With Paras</h3>
+                            <p>Ingredients for home bakers, from everyday to special.</p>
+                            <ul>
+                                <li>Baking chocolate &amp; cocoa</li>
+                                <li>Sprinkles, essences &amp; colours</li>
+                                <li>Flours, sugar &amp; dry fruits</li>
+                                <li>Ask us for special orders</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20baking%20items" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="more">
+                        <img src="images/display-window.jpg" alt="Gift boxes in the display window">
+                        <div class="product-body">
+                            <span class="tag">Gifting</span>
+                            <h3>Gift Hampers</h3>
+                            <p>Custom hampers for Diwali, birthdays, weddings and corporate gifting. Tell us your budget and we'll do the rest.</p>
+                            <ul>
+                                <li>Chocolate hampers</li>
+                                <li>Dry fruit &amp; snack boxes</li>
+                                <li>Festive gift packs</li>
+                            </ul>
+                            <a href="contact.html" class="ask-link">Enquire about a hamper →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="more">
+                        <img src="images/cat-personal.jpg" alt="Personal care shelves">
+                        <div class="product-body">
+                            <span class="tag">Personal Care</span>
+                            <h3>Personal &amp; Home Care</h3>
+                            <p>Imported and premium body care next to everyday essentials.</p>
+                            <ul>
+                                <li>Brut grooming range</li>
+                                <li>Plix wellness</li>
+                                <li>Bigen hair colour</li>
+                                <li>Household &amp; cleaning products</li>
+                            </ul>
+                            <a href="https://wa.me/919824726666?text=Hi%2C%20I%20want%20to%20know%20about%20personal%20care%20products" class="ask-link" target="_blank">Ask on WhatsApp →</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="more">
+                        <img src="images/imported-drinks.jpg" alt="Customer holding a can at the store">
+                        <div class="product-body">
+                            <span class="tag">Exclusives</span>
+                            <h3>New Arrivals &amp; Exclusives</h3>
+                            <p>New imported products arrive regularly. Follow us on Instagram to see them first.</p>
+                            <ul>
+                                <li>Limited edition flavours</li>
+                                <li>Festive specials</li>
+                                <li>Customer requests</li>
+                            </ul>
+                            <a href="https://www.instagram.com/paras.gourmetstore/" class="ask-link" target="_blank">Follow @paras.gourmetstore →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="no-results">No products found. Try another word, or <a href="contact.html">ask us directly</a>.</p>
+            </div>
+        </section>
+
+        <!-- ===== BRANDS ===== -->
+        <section class="brands">
+            <div class="container">
+                <div class="section-title">
+                    <span class="eyebrow">Brands you'll find</span>
+                    <h2>Some of our popular brands</h2>
+                </div>
+
+                <ul class="brand-list">
+                    <li>Nutella</li>
+                    <li>Lotus Biscoff</li>
+                    <li>Toblerone</li>
+                    <li>Galaxy</li>
+                    <li>Hershey's</li>
+                    <li>M&amp;M's</li>
+                    <li>Pringles</li>
+                    <li>Kettle</li>
+                    <li>Heinz</li>
+                    <li>Figaro</li>
+                    <li>Top Ramen</li>
+                    <li>McCain</li>
+                    <li>Prime</li>
+                    <li>Monster</li>
+                    <li>Red Bull</li>
+                    <li>Schweppes</li>
+                    <li>Svami</li>
+                    <li>Monin</li>
+                    <li>Max Protein</li>
+                    <li>Davidoff</li>
+                    <li>Brut</li>
+                    <li>Plix</li>
+                </ul>
+
+                <p class="note">* Brand availability may change. Please call or WhatsApp to confirm stock and prices.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo"><img src="images/logo.png" alt="Paras Gourmet Store logo"></a>
+                <p>Ahmedabad's own gourmet store since 1979. Imported chocolates, beverages, snacks, organic food and everyday groceries under one roof.</p>
+                <div class="socials">
+                    <a href="https://www.instagram.com/paras.gourmetstore/" target="_blank">Instagram</a>
+                    <a href="https://wa.me/919824726666" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Our Range</a></li>
+                    <li><a href="reviews.html">Customer Reviews</a></li>
+                    <li><a href="contact.html">Contact &amp; Directions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Shela Branch</h4>
+                <ul>
+                    <li>A-4, Ground Floor, Block A, Sky City Arcade, Club O7 Road, Shela, Ahmedabad 380057</li>
+                    <li><a href="tel:+919824726666">📞 98247 26666</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Navrangpura (Since 1979)</h4>
+                <ul>
+                    <li>Ambalal Chambers, Shri B.L. Dandwala Marg, St. Xavier's School Road, Navrangpura, Ahmedabad 380009</li>
+                    <li><a href="tel:+919724126666">📞 97241 26666</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Paras Gourmet Store, Ahmedabad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="toTop" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
